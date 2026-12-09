@@ -19,4 +19,6 @@ Netherward seals the Nether. Portals still light, but they take the player nowhe
 
 - [Data Files](Data-Files): loot tables, tags, the recipe, the Tooltip Overhaul frame file, the birthdays file.
 
+[Translating](Translating): putting Netherward into another language, the translation kit.
+
 [FAQ](FAQ) answers the short questions.
